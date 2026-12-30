@@ -1,0 +1,14 @@
+scanners:
+  zyxel_creds:
+    enabled: true
+    target_files: ["etc/shadow", "etc/passwd", "conf/system.conf"]
+    known_accounts: ["zyfwp"]
+  zoho_webshell:
+    enabled: true
+    upload_dirs: ["ManageEngine/ServiceDesk/bin", "DesktopCentral_Server/webapps"]
+    extensions: [".jsp", ".jspx", ".jar", ".war"]
+    suspicious_keywords: ["Runtime.getRuntime", "ProcessBuilder", "javax.crypto", "base64"]
+
+reporting:
+  format: "json"
+  min_severity: "medium"
